@@ -1,0 +1,42 @@
+
+
+.gallery {
+ /* text-align: center;
+ position: relative; */
+}
+
+.main {
+ width: 30%;
+ height: auto;
+ margin-bottom: 10px;
+ border-radius: 10px;
+ cursor: pointer;
+ 
+ 
+}
+.mains{
+ width: 30%;
+ height: auto;
+ margin-bottom: 15px;
+ border-radius: 15px;
+ cursor: pointer;
+ background-color: black;
+ border-radius: 20%;
+}
+.thumbnails img {
+     width: 60px;
+margin: 5px;
+ cursor: pointer;
+ border: 2px solid transparent;
+ transition: 0.3s;
+ /* position: absolute;
+ bottom: 20px;
+ left: 20px;
+ display: flex;
+ flex-direction: column;
+ gap: 10px; */
+}
+
+.thumbnails img:hover {
+border: 2px solid #00aaff;
+}
